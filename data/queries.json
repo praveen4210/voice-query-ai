@@ -1,0 +1,14 @@
+[
+  {
+    "query": "Show me all employees in IT department",
+    "sql": "SELECT * FROM employees WHERE department='IT';"
+  },
+  {
+    "query": "List employees with salary above 70000",
+    "sql": "SELECT * FROM employees WHERE salary > 70000;"
+  },
+  {
+    "query": "Get all HR employees",
+    "sql": "SELECT * FROM employees WHERE department='HR';"
+  }
+]
